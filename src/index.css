@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-black: #0a0a0a;
+  --color-brand-dark: #141414;
+  --color-brand-orange: #FF5500;
+  --color-brand-orange-hover: #FF7733;
+  --color-brand-orange-active: #FF3300;
+  --color-brand-orange-tint: rgba(255, 85, 0, 0.12);
+  --color-brand-success: #22c55e;
+  --color-brand-gray: #262626;
+  --color-brand-light: #f5f5f5;
+}
+
+body {
+  background-color: var(--color-brand-black);
+  color: var(--color-brand-light);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 9999;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--color-brand-orange);
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  transform: translateY(-180%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+a:focus-visible,
+button:focus-visible,
+[role='button']:focus-visible {
+  outline: 2px solid var(--color-brand-orange);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--color-brand-orange);
+  color: white;
+}
+
+.floating-whatsapp {
+  right: max(24px, calc(env(safe-area-inset-right, 0px) + 16px));
+  bottom: max(24px, calc(env(safe-area-inset-bottom, 0px) + 16px));
+}
+
+@media (max-width: 379px) {
+  .hero-title {
+    font-size: 2.25rem;
+    line-height: 1;
+  }
+}
+
+.stroke-text {
+  -webkit-text-stroke: clamp(1px, 0.15vw, 2px) white;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee 22s linear infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
