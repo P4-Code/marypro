@@ -371,7 +371,10 @@ export const siteContent = {
       successMessage: 'Recebemos seus dados. Vamos entrar em contato em breve.',
       errorMessage: 'Não foi possível enviar agora. Tente novamente em instantes.',
       privacyNote: 'Seus dados são usados apenas para contato comercial da MaryPro.',
-      endpoint: 'https://formsubmit.co/ajax/contato@marypro.com.br',
+      formSubmit: {
+        toEmail: 'techservir@gmail.com',
+        useAjax: true
+      },
       subject: 'Novo lead - Diagnóstico grátis (site MaryPro)',
       fields: {
         nameLabel: 'Nome',
