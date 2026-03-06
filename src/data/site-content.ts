@@ -70,21 +70,21 @@ export const siteContent = {
     scrollLabel: 'Scroll'
   },
   about: {
-    kicker: 'Autonomia de canal',
-    imageAlt: 'Entregador',
-    badgeTitle: 'Frota própria?',
-    badgeDescription: 'A gente te ajuda a assumir o controle.',
-    titlePrefix: 'Chega de',
-    titleHighlight: 'Taxas Abusivas',
+    kicker: 'Cardápio digital que converte',
+    imageAlt: 'Demonstração do cardápio digital em vídeo',
+    badgeTitle: 'Seu cardápio vende mais',
+    badgeDescription: 'Pedidos diretos, sem depender de app.',
+    titlePrefix: 'Seu Delivery',
+    titleHighlight: 'No Seu Controle',
     description:
-      'Apps ajudam no começo, mas comprimem sua margem no longo prazo. Nós estruturamos seu canal próprio de vendas e logística para você crescer com autonomia.',
+      'Transforme o WhatsApp e o link do seu cardápio em um canal próprio de vendas. Você reduz taxas, aumenta ticket médio e cria uma experiência profissional que faz o cliente voltar.',
     bullets: [
-      'Tenha um canal de vendas próprio',
-      'Aumente recorrência e fidelização',
-      'Proteja sua margem de lucro',
-      'Padronize a operação para escalar'
+      'Cardápio digital com visual profissional e foco em conversão',
+      'Fluxo simples para pedir em poucos cliques, sem fricção',
+      'Mais lucro por pedido com menos dependência de marketplaces',
+      'Base de clientes própria para recorrência e campanhas'
     ],
-    ctaLabel: 'Quero entender como funciona',
+    ctaLabel: 'Quero meu cardápio vendendo hoje',
     ctaHref: '#contact'
   },
   howItWorks: {

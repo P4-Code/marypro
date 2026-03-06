@@ -2,7 +2,6 @@ import { motion } from 'motion/react';
 import { Truck } from 'lucide-react';
 import SectionTransition from '@/src/components/SectionTransition';
 import type { SiteContent } from '@/src/data/site-content';
-import aboutDeliveryImage from '@/src/assets/about-delivery.svg';
 
 type AboutSectionProps = {
   about: SiteContent['about'];
@@ -21,12 +20,17 @@ export default function AboutSection({ about }: AboutSectionProps) {
             transition={{ duration: 0.8 }}
           >
             <div className="absolute -inset-4 bg-brand-orange/12 blur-2xl md:blur-3xl rounded-full" />
-            <img
-              src={aboutDeliveryImage}
-              alt={about.imageAlt}
+            <video
               className="relative w-full h-[600px] object-cover rounded-3xl grayscale hover:grayscale-0 transition-all duration-700"
-              referrerPolicy="no-referrer"
-            />
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              aria-label={about.imageAlt}
+            >
+              <source src="/grok-video-208c7d1e-cd61-43c2-953c-c7441f1c4f06.mp4" type="video/mp4" />
+            </video>
             <div className="absolute bottom-8 left-8 right-8 bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/10">
               <div className="flex items-center gap-4">
                 <div className="bg-brand-orange p-3 rounded-full text-brand-black">
